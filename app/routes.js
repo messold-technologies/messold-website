@@ -1480,5 +1480,11 @@ module.exports = function(app)
         res.redirect('https://docs.google.com/document/d/1vMLNbk2dAcHxKCFfetEOFfO3szWoY655jomaMdXIBpE/edit?tab=t.0');
     });
 
+    app.get('/portfolio', function(req, res) {
+        res.sendFile(
+             path.join(__dirname, '..', 'public', 'data', 'Messold Technologies Brandbook.pdf')
+        );
+    });
+
 
 }
