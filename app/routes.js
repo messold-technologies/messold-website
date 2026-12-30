@@ -1223,6 +1223,10 @@ module.exports = function(app)
     {
         res.render('label-reyya-case-study.html')
     })
+    app.get('/mmt-acoustix-case-study', function(req, res)
+    {
+        res.render('mmt-acoustix-case-study.html')
+    })
     app.get('/leaf', function(req, res)
     {
         res.render('leaf-case-study.html')
