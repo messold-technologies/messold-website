@@ -1219,6 +1219,10 @@ module.exports = function(app)
     {
         res.render('kimtrue-case-study.html')
     })
+    app.get('/label-reyya-case-study', function(req, res)
+    {
+        res.render('label-reyya-case-study.html')
+    })
     app.get('/leaf', function(req, res)
     {
         res.render('leaf-case-study.html')
