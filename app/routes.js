@@ -1227,6 +1227,10 @@ module.exports = function(app)
     {
         res.render('mmt-acoustix-case-study.html')
     })
+    app.get('/classicuir-case-study', function(req, res)
+    {
+        res.render('classicuir-case-study.html')
+    })
     app.get('/leaf', function(req, res)
     {
         res.render('leaf-case-study.html')
