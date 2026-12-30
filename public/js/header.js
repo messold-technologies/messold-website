@@ -103,7 +103,7 @@
           </li>
           <li class="ms-nav__item" style="--ms-i:5">
             <span class="ms-nav__num" aria-hidden="true">06</span>
-            <a class="ms-nav__link" href="/careers" data-ms-key="careers" target="_blank"><span class="ms-nav__mask"><span class="ms-nav__text">Careers</span></span></a>
+            <a class="ms-nav__link" href="https://messold.notion.site/Careers-at-Messold-0a7e0630c94346979ce09c5a22e5c9e0" data-ms-key="careers" target="_blank"><span class="ms-nav__mask"><span class="ms-nav__text">Careers</span></span></a>
           </li>
           <li class="ms-nav__item" style="--ms-i:6">
             <span class="ms-nav__num" aria-hidden="true">07</span>
