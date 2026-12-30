@@ -1183,6 +1183,10 @@ module.exports = function(app)
     {
         res.render('miniklub-case-study.html')
     })
+    app.get('/janasya-case-study', function(req, res)
+    {
+        res.render('janasya-case-study.html')
+    })
     app.get('/harrys', function(req, res)
     {
         res.render('harrys-case-study.html')
