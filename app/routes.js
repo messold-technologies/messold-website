@@ -1179,6 +1179,10 @@ module.exports = function(app)
     {
         res.render('udd-case-study.html')
     })
+    app.get('/miniklub-case-study', function(req, res)
+    {
+        res.render('miniklub-case-study.html')
+    })
     app.get('/harrys', function(req, res)
     {
         res.render('harrys-case-study.html')
